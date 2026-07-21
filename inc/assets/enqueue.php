@@ -131,6 +131,18 @@ function enqueue_assets(): void {
 			true
 		);
 	}
+
+	// Auto table of contents block - toggle button.
+	// Note: has_block() does not work in templates.
+	if ( ! \is_admin() ) {
+		\wp_enqueue_script(
+			'gn-block-react-sommaire-auto-js',
+			$plugin_url . 'assets/js/sommaire-auto.js',
+			array(),
+			\filemtime( GNBLOCK_DIR . 'assets/js/sommaire-auto.js' ),
+			true
+		);
+	}
 }
 
 /**
@@ -166,6 +178,7 @@ function defer_scripts( string $tag, string $handle, string $src ): string {
 		'gn-block-react-image-video-js',
 		'gn-block-react-compteur-anime-js',
 		'gn-block-react-progression-scroll-js',
+		'gn-block-react-sommaire-auto-js',
 	);
 
 	if ( \in_array( $handle, $scripts_to_defer, true ) ) {

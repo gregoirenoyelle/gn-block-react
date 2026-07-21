@@ -35,27 +35,27 @@ msgid "TABLE OF CONTENTS"
 msgstr "SOMMAIRE"
 
 #: build/sommaire-auto/index.js:1
-#: src/sommaire-auto/edit.js:45
+#: src/sommaire-auto/edit.js:66
 msgid "Introduction to the topic"
 msgstr "Introduction du sujet"
 
 #: build/sommaire-auto/index.js:1
-#: src/sommaire-auto/edit.js:50
+#: src/sommaire-auto/edit.js:71
 msgid "Key points"
 msgstr "Points importants"
 
 #: build/sommaire-auto/index.js:1
-#: src/sommaire-auto/edit.js:55
+#: src/sommaire-auto/edit.js:76
 msgid "Content optimization"
 msgstr "Optimisation du contenu"
 
 #: build/sommaire-auto/index.js:1
-#: src/sommaire-auto/edit.js:60
+#: src/sommaire-auto/edit.js:81
 msgid "Conclusion"
 msgstr "Conclusion"
 
 #: build/sommaire-auto/index.js:1
-#: src/sommaire-auto/edit.js:39
+#: src/sommaire-auto/edit.js:53
 msgid "Editor notice: The table of contents is only visible on the front-end."
 msgstr "Note : Le sommaire est visible uniquement sur le site public."
 
@@ -69,36 +69,36 @@ msgstr ""
 msgid "https://www.gregoire-noyelle.com"
 msgstr ""
 
-#: build/temps-lecture/render.php:10
-#: src/temps-lecture/render.php:10
+#: build/temps-lecture/render.php:16
+#: src/temps-lecture/render.php:16
 #: build/temps-lecture/index.js:1
 #: src/temps-lecture/edit.js:33
 #: src/temps-lecture/edit.js:39
 msgid "min."
 msgstr "min."
 
-#: build/title-archive/render.php:31
-#: src/title-archive/render.php:31
+#: build/title-archive/render.php:36
+#: src/title-archive/render.php:36
 msgid "Archives"
 msgstr "Archives"
 
 #: build/boutons-partages/index.js:1
 #: build/image-icone/index.js:1
-#: src/boutons-partages/edit.js:37
+#: src/boutons-partages/edit.js:38
 #: src/image-icone/edit.js:44
 msgid "Facebook"
 msgstr "Facebook"
 
 #: build/boutons-partages/index.js:1
 #: build/image-icone/index.js:1
-#: src/boutons-partages/edit.js:42
+#: src/boutons-partages/edit.js:43
 #: src/image-icone/edit.js:65
 msgid "LinkedIn"
 msgstr "LinkedIn"
 
 #: build/boutons-partages/index.js:1
 #: build/image-icone/index.js:1
-#: src/boutons-partages/edit.js:47
+#: src/boutons-partages/edit.js:48
 #: src/image-icone/edit.js:94
 msgid "WhatsApp"
 msgstr "WhatsApp"
@@ -528,67 +528,65 @@ msgctxt "block description"
 msgid "Add a prefix and suffix to archive titles"
 msgstr "Ajouter un préfixe et suffixe au titre des archives"
 
-#: build/boutons-partages/render.php:45
-#: build/boutons-partages/render.php:46
-#: src/boutons-partages/render.php:45
-#: src/boutons-partages/render.php:46
+#: build/boutons-partages/render.php:53
+#: build/boutons-partages/render.php:54
+#: src/boutons-partages/render.php:53
+#: src/boutons-partages/render.php:54
 msgid "Share on Facebook"
 msgstr "Partager sur Facebook"
 
-#: build/boutons-partages/render.php:56
-#: build/boutons-partages/render.php:57
-#: src/boutons-partages/render.php:56
-#: src/boutons-partages/render.php:57
+#: build/boutons-partages/render.php:64
+#: build/boutons-partages/render.php:65
+#: src/boutons-partages/render.php:64
+#: src/boutons-partages/render.php:65
 msgid "Share on LinkedIn"
 msgstr "Partager sur LinkedIn"
 
-#: build/boutons-partages/render.php:67
-#: build/boutons-partages/render.php:68
-#: src/boutons-partages/render.php:67
-#: src/boutons-partages/render.php:68
+#: build/boutons-partages/render.php:75
+#: build/boutons-partages/render.php:76
+#: src/boutons-partages/render.php:75
+#: src/boutons-partages/render.php:76
 msgid "Share on WhatsApp"
 msgstr "Partager sur WhatsApp"
 
-#: build/boutons-partages/render.php:76
-#: src/boutons-partages/render.php:76
+#: build/boutons-partages/render.php:84
+#: src/boutons-partages/render.php:84
 msgid "Content sharing"
 msgstr "Partage de contenu"
 
-#: build/boutons-partages/render.php:78
-#: src/boutons-partages/render.php:78
+#: build/boutons-partages/render.php:86
+#: src/boutons-partages/render.php:86
 #: build/boutons-partages/index.js:1
-#: src/boutons-partages/edit.js:52
+#: src/boutons-partages/edit.js:53
 msgid "Send by email"
 msgstr "Envoyer par email"
 
-#: build/boutons-partages/render.php:79
-#: src/boutons-partages/render.php:79
+#: build/boutons-partages/render.php:87
+#: src/boutons-partages/render.php:87
 msgid "Share by email"
 msgstr "Partager par email"
 
-#: build/boutons-partages/render.php:91
-#: build/boutons-partages/render.php:92
-#: src/boutons-partages/render.php:91
-#: src/boutons-partages/render.php:92
+#: build/boutons-partages/render.php:99
+#: build/boutons-partages/render.php:100
+#: src/boutons-partages/render.php:99
+#: src/boutons-partages/render.php:100
 #: build/boutons-partages/index.js:1
-#: src/boutons-partages/edit.js:57
+#: src/boutons-partages/edit.js:58
 msgid "Copy link"
 msgstr "Copier le lien"
 
 #: build/boutons-partages/index.js:1
-#: src/boutons-partages/edit.js:35
+#: src/boutons-partages/edit.js:36
 msgid "Share Services"
 msgstr "Services de partage"
 
 #: build/boutons-partages/index.js:1
-#: build/resume-ia/index.js:1
-#: src/boutons-partages/edit.js:65
-#: src/resume-ia/edit.js:76
+#: src/boutons-partages/edit.js:71
 msgid "Icon Spacing"
 msgstr "Espacement des icônes"
 
 #: build/boutons-partages/index.js:1
-#: src/boutons-partages/edit.js:67
+#: src/boutons-partages/edit.js:73
 msgid "Space between icons"
 msgstr "Espacement entre les icônes"
 
@@ -604,8 +602,8 @@ msgctxt "block description"
 msgid "Choose share buttons"
 msgstr "Choisir les boutons de partages"
 
-#: build/compteur-anime/render.php:28
-#: src/compteur-anime/render.php:28
+#: build/compteur-anime/render.php:33
+#: src/compteur-anime/render.php:33
 #, php-format
 msgid "Counter: %s%s%s"
 msgstr "Compteur : %s%s%s"
@@ -652,8 +650,8 @@ msgctxt "block description"
 msgid "An animated counter with visual effect"
 msgstr "Un compteur animé avec effet visuel"
 
-#: build/image-icone/render.php:25
-#: src/image-icone/render.php:25
+#: build/image-icone/render.php:34
+#: src/image-icone/render.php:34
 #: build/image-icone/index.js:1
 #: src/image-icone/edit.js:103
 msgid "Icon"
@@ -1066,59 +1064,59 @@ msgstr "z-Sup: Logo Activ'Route"
 msgid "z-Sup: LDC Logo"
 msgstr "z-Sup: Logo LDC"
 
-#: inc/admin/options-page.php:98
+#: inc/admin/options-page.php:101
 msgid "Available Blocks"
 msgstr "Blocs disponibles"
 
-#: inc/admin/options-page.php:116
+#: inc/admin/options-page.php:122
 msgid "Advanced Settings"
 msgstr "Paramètres avancés"
 
-#: inc/admin/options-page.php:123
+#: inc/admin/options-page.php:129
 msgid "Automatic Cleanup"
 msgstr "Nettoyage automatique"
 
-#: inc/admin/options-page.php:131
+#: inc/admin/options-page.php:137
 msgid "Automatic Anchors on"
 msgstr "Ancres automatiques sur"
 
-#: inc/admin/options-page.php:146
+#: inc/admin/options-page.php:151
 msgid "Enable or disable blocks as needed. Disabled blocks will not be loaded."
 msgstr "Activez ou désactivez les blocs selon vos besoins. Les blocs désactivés ne seront pas chargés."
 
-#: inc/admin/options-page.php:163
+#: inc/admin/options-page.php:168
 msgid "Enable this block in the editor"
 msgstr "Activer ce bloc dans l'éditeur"
 
-#: inc/admin/options-page.php:174
+#: inc/admin/options-page.php:179
 msgid "Management and maintenance options for the plugin."
 msgstr "Options de gestion et maintenance de l'extension."
 
-#: inc/admin/options-page.php:187
+#: inc/admin/options-page.php:193
 msgid "Delete all settings when uninstalling the plugin"
 msgstr "Supprimer tous les paramètres lors de la désinstallation du plugin"
 
-#: inc/admin/options-page.php:189
+#: inc/admin/options-page.php:195
 msgid "If enabled, all settings will be permanently deleted when the plugin is removed."
 msgstr "Si activé, tous les réglages seront supprimés définitivement lors de la suppression du plugin."
 
-#: inc/admin/options-page.php:229
+#: inc/admin/options-page.php:235
 msgid "Select content types where H2 anchors should be added automatically (requires the Auto Table of Contents block)."
 msgstr "Sélectionnez les types de contenu où les ancres H2 doivent être ajoutées automatiquement (nécessite le bloc Sommaire automatique)."
 
-#: inc/admin/options-page.php:247
+#: inc/admin/options-page.php:253
 msgid "Settings saved successfully."
 msgstr "Paramètres enregistrés avec succès."
 
-#: inc/admin/options-page.php:260
+#: inc/admin/options-page.php:266
 msgid "Save Settings"
 msgstr "Enregistrer les paramètres"
 
-#: inc/admin/options-page.php:265
+#: inc/admin/options-page.php:271
 msgid "Information:"
 msgstr "Information :"
 
-#: inc/admin/options-page.php:265
+#: inc/admin/options-page.php:271
 msgid "These settings help optimize performance by only loading the blocks you need."
 msgstr "Ces paramètres permettent d'optimiser les performances en ne chargeant que les blocs nécessaires."
 
@@ -1132,49 +1130,49 @@ msgstr ""
 msgid "Custom blocks for the project."
 msgstr "Blocs personnalisés pour le projet."
 
-#: inc/admin/options-page.php:22
+#: inc/admin/options-page.php:26
 msgid "Share Buttons"
 msgstr "Boutons de partage"
 
-#: inc/admin/options-page.php:23
+#: inc/admin/options-page.php:27
 msgid "Animated Counter"
 msgstr "Compteur animé"
 
-#: inc/admin/options-page.php:24
+#: inc/admin/options-page.php:28
 msgid "Current Year"
 msgstr "Année en cours"
 
-#: inc/admin/options-page.php:25
+#: inc/admin/options-page.php:29
 msgid "Icon Image"
 msgstr "Image Icones"
 
-#: inc/admin/options-page.php:26
+#: inc/admin/options-page.php:30
 msgid "Image Video"
 msgstr "Image Vidéo"
 
-#: inc/admin/options-page.php:29
+#: inc/admin/options-page.php:33
 msgid "Back to Top"
 msgstr "Retour vers le haut"
 
-#: inc/admin/options-page.php:30
+#: inc/admin/options-page.php:34
 msgid "Swiper Slider"
 msgstr "Slider Swiper"
 
-#: inc/admin/options-page.php:31
+#: inc/admin/options-page.php:35
 #: build/slider-image/index.js:1
 #: src/slider-image/edit.js:102
 msgid "Image Slider"
 msgstr "Slider d'images"
 
-#: inc/admin/options-page.php:32
+#: inc/admin/options-page.php:36
 msgid "Auto Table of Contents"
 msgstr "Sommaire automatique"
 
-#: inc/admin/options-page.php:33
+#: inc/admin/options-page.php:37
 msgid "Reading Time"
 msgstr "Temps de lecture"
 
-#: inc/admin/options-page.php:34
+#: inc/admin/options-page.php:38
 msgid "Archive Title with Prefix and Suffix"
 msgstr "Titre archive avec préfixe et suffixe"
 
@@ -1212,7 +1210,7 @@ msgctxt "block description"
 msgid "Displays the current server year dynamically, with optional text before and after."
 msgstr "Affiche l'année du serveur dynamiquement, avec un texte optionnel avant et après."
 
-#: inc/admin/options-page.php:27
+#: inc/admin/options-page.php:31
 msgid "Scroll Progress"
 msgstr "Progression du scroll"
 
@@ -1273,96 +1271,91 @@ msgstr "IA Mistral"
 msgid "AI Perplexity"
 msgstr "IA Perplexity"
 
-#: build/resume-ia/render.php:23
-#: src/resume-ia/render.php:23
+#: build/resume-ia/render.php:22
+#: src/resume-ia/render.php:22
 msgid "Summarize this article concisely, listing the 5 to 8 key points to remember for the reader. Use a professional and friendly tone, no more than 150 words."
 msgstr "Résume cet article de manière concise, en listant les 5 à 8 points clés à retenir pour le lecteur. Adopte un ton professionnel et bienveillant, ne dépasse pas 150 mots."
 
-#: build/resume-ia/render.php:75
-#: src/resume-ia/render.php:75
+#: build/resume-ia/render.php:86
+#: src/resume-ia/render.php:86
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:88
+#: src/resume-ia/edit.js:87
 msgid "Summarize this post with an AI service"
 msgstr "Résumer cet article avec un service IA"
-
-#: build/resume-ia/render.php:78
-#: src/resume-ia/render.php:78
-#: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:90
-msgid "Summarize this post with:"
-msgstr "Résumer cet article avec :"
 
 #: build/resume-ia/render.php:89
 #: src/resume-ia/render.php:89
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:95
+#: src/resume-ia/edit.js:89
+msgid "Summarize this post with:"
+msgstr "Résumer cet article avec :"
+
+#: build/resume-ia/render.php:100
+#: src/resume-ia/render.php:100
+#: build/resume-ia/index.js:1
+#: src/resume-ia/edit.js:94
 msgid "Summarize with ChatGPT"
 msgstr "Résumer avec ChatGPT"
 
-#: build/resume-ia/render.php:102
-#: src/resume-ia/render.php:102
+#: build/resume-ia/render.php:113
+#: src/resume-ia/render.php:113
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:103
+#: src/resume-ia/edit.js:102
 msgid "Summarize with Claude"
 msgstr "Résumer avec Claude"
 
-#: build/resume-ia/render.php:115
-#: src/resume-ia/render.php:115
+#: build/resume-ia/render.php:126
+#: src/resume-ia/render.php:126
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:111
+#: src/resume-ia/edit.js:110
 msgid "Summarize with Mistral"
 msgstr "Résumer avec Mistral"
 
-#: build/resume-ia/render.php:128
-#: src/resume-ia/render.php:128
+#: build/resume-ia/render.php:139
+#: src/resume-ia/render.php:139
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:119
+#: src/resume-ia/edit.js:118
 msgid "Summarize with Perplexity"
 msgstr "Résumer avec Perplexity"
 
-#: inc/admin/options-page.php:28
+#: inc/admin/options-page.php:32
 msgid "AI Summary"
 msgstr "Résumé IA"
 
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:27
+#: src/resume-ia/edit.js:38
 msgid "AI Services"
 msgstr "Services IA"
 
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:49
+#: src/resume-ia/edit.js:60
 msgid "Custom prompt"
 msgstr "Prompt personnalisé"
 
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:52
+#: src/resume-ia/edit.js:63
 msgid "Leave empty to use the default: \"Summarize this article concisely, listing the 5 to 8 key points to remember for the reader. Use a professional and friendly tone, no more than 150 words.\" — Title and URL are always appended automatically."
 msgstr "Laisser vide pour utiliser le prompt par défaut : « Résume cet article de manière concise, en listant les 5 à 8 points clés à retenir pour le lecteur. Adopte un ton professionnel et bienveillant, ne dépasse pas 150 mots. » — Le titre et l'URL sont toujours ajoutés automatiquement."
 
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:58
+#: src/resume-ia/edit.js:69
 msgid "URL Tracking"
 msgstr "Suivi URL"
 
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:60
+#: src/resume-ia/edit.js:71
 msgid "Enable UTM tracking"
 msgstr "Activer le suivi UTM"
 
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:63
+#: src/resume-ia/edit.js:74
 msgid "Appends utm_source (per service) and utm_medium to the post URL in the prompt."
 msgstr "Ajoute utm_source (par service) et utm_medium à l'URL de l'article dans le prompt."
 
 #: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:67
+#: src/resume-ia/edit.js:78
 msgid "utm_medium"
 msgstr "utm_medium"
-
-#: build/resume-ia/index.js:1
-#: src/resume-ia/edit.js:78
-msgid "Space between buttons"
-msgstr "Espace entre les boutons"
 
 #: build/resume-ia/block.json
 #: src/resume-ia/block.json
@@ -1375,3 +1368,40 @@ msgstr "Résumé IA"
 msgctxt "block description"
 msgid "Summarize this post with an AI service"
 msgstr "Résumer cet article avec un service IA"
+
+#: build/boutons-partages/render.php:111
+#: build/boutons-partages/render.php:112
+#: src/boutons-partages/render.php:111
+#: src/boutons-partages/render.php:112
+msgid "Print this page"
+msgstr "Imprimer cette page"
+
+#: build/sommaire-auto/render.php:101
+#: src/sommaire-auto/render.php:101
+msgid "Toggle table of contents"
+msgstr "Afficher/masquer le sommaire"
+
+#: build/boutons-partages/index.js:1
+#: src/boutons-partages/edit.js:63
+msgid "Print"
+msgstr "Imprimer"
+
+#: build/sommaire-auto/index.js:1
+#: src/sommaire-auto/edit.js:35
+msgid "Show/hide toggle button"
+msgstr "Bouton d'affichage/masquage"
+
+#: build/sommaire-auto/index.js:1
+#: src/sommaire-auto/edit.js:38
+msgid "Add a button to collapse or expand the table of contents on the front-end"
+msgstr "Ajoute un bouton pour replier ou déplier le sommaire sur le site"
+
+#: build/sommaire-auto/index.js:1
+#: src/sommaire-auto/edit.js:42
+msgid "Open by default"
+msgstr "Ouvert par défaut"
+
+#: build/sommaire-auto/index.js:1
+#: src/sommaire-auto/edit.js:45
+msgid "The table of contents is closed by default unless enabled here"
+msgstr "Le sommaire est fermé par défaut, sauf si cette option est activée"

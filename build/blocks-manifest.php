@@ -583,6 +583,14 @@ return array(
 			'prefixText' => array(
 				'type' => 'string',
 				'default' => ''
+			),
+			'enableToggle' => array(
+				'type' => 'boolean',
+				'default' => false
+			),
+			'openByDefault' => array(
+				'type' => 'boolean',
+				'default' => false
 			)
 		),
 		'supports' => array(

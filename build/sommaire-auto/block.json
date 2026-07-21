@@ -12,6 +12,14 @@
     "prefixText": {
       "type": "string",
       "default": ""
+    },
+    "enableToggle": {
+      "type": "boolean",
+      "default": false
+    },
+    "openByDefault": {
+      "type": "boolean",
+      "default": false
     }
   },
   "supports": {

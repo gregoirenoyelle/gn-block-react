@@ -24,6 +24,11 @@ $prefix_text = ! empty( $attributes['prefixText'] )
 	? $attributes['prefixText']
 	: __( 'TABLE OF CONTENTS', 'gn-block-react' );
 
+// Toggle button to collapse/expand the table of contents.
+$enable_toggle    = ! empty( $attributes['enableToggle'] );
+$open_by_default  = ! empty( $attributes['openByDefault'] );
+$is_collapsed     = $enable_toggle && ! $open_by_default;
+
 // Get current post (works in FSE).
 $current_post = get_post();
 if ( ! $current_post ) {
@@ -75,16 +80,29 @@ foreach ( $headings as $index => $h2 ) {
 
 $sommaire .= '</ul>';
 
-$wrapper_attributes = get_block_wrapper_attributes( array( 
-    'class' => 'gn-sommaire-auto-block',
+$wrapper_attributes = get_block_wrapper_attributes( array(
+    'class' => 'gn-sommaire-auto-block' . ( $enable_toggle ? ' has-toggle' : '' ),
     'role' => 'navigation',
     'aria-label' => esc_attr( $prefix_text )
 ) );
+
+// Unique ID for the collapsible list (supports multiple instances on the same page).
+$list_id = wp_unique_id( 'gn-sommaire-auto-list-' );
 ?>
 
 <section <?php echo $wrapper_attributes; ?>>
-    <?php if ( ! empty( $prefix_text ) ) : ?>
-        <p class="gn-sommaire-auto-prefix"><?php echo esc_html( $prefix_text ); ?></p>
-    <?php endif; ?>
-    <?php echo $sommaire; ?>
+    <div class="gn-sommaire-auto-header">
+        <?php if ( ! empty( $prefix_text ) ) : ?>
+            <p class="gn-sommaire-auto-prefix"><?php echo esc_html( $prefix_text ); ?></p>
+        <?php endif; ?>
+        <?php if ( $enable_toggle ) : ?>
+            <button type="button" class="gn-sommaire-auto-toggle" aria-expanded="<?php echo $is_collapsed ? 'false' : 'true'; ?>" aria-controls="<?php echo esc_attr( $list_id ); ?>">
+                <i class="gn-block-icone gn-sommaire-auto-toggle-icon" aria-hidden="true">&#x<?php echo $is_collapsed ? 'ea04' : 'ea1f'; ?>;</i>
+                <span class="sr-only-sommaire-auto-toggle"><?php esc_html_e( 'Toggle table of contents', 'gn-block-react' ); ?></span>
+            </button>
+        <?php endif; ?>
+    </div>
+    <div id="<?php echo esc_attr( $list_id ); ?>" class="gn-sommaire-auto-list-wrapper<?php echo $is_collapsed ? ' is-collapsed' : ''; ?>">
+        <?php echo $sommaire; ?>
+    </div>
 </section>
