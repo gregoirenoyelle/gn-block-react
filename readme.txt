@@ -4,7 +4,7 @@ Contributors: Grégoire Noyelle
 Requires at least: 6.7
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 2.0.4
+Stable tag: 2.3.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: gutenberg, blocks, custom-blocks, react, fse, block-editor, social-sharing, table-of-contents

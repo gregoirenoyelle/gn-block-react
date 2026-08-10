@@ -182,10 +182,12 @@ function defer_scripts( string $tag, string $handle, string $src ): string {
 	);
 
 	if ( \in_array( $handle, $scripts_to_defer, true ) ) {
+		// phpcs:disable WordPress.WP.EnqueuedResources.NonEnqueuedScript -- rewrites the tag of an already wp_enqueue_script()-registered handle via script_loader_tag; not a bypass.
 		return \sprintf(
 			'<script src="%s" defer></script>' . "\n",
 			\esc_url( $src )
 		);
+		// phpcs:enable WordPress.WP.EnqueuedResources.NonEnqueuedScript
 	}
 
 	return $tag;

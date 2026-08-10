@@ -30,7 +30,8 @@ function get_video_embed(): void {
 	// Rate limiting: check recent calls (max 10 per minute per IP).
 	$user_ip       = \sanitize_text_field( $_SERVER['REMOTE_ADDR'] ?? '' );
 	$transient_key = 'gn_video_embed_' . \md5( $user_ip );
-	$requests      = \get_transient( $transient_key ) ?: array();
+	$requests      = \get_transient( $transient_key );
+	$requests      = $requests ? $requests : array();
 	$current_time  = \time();
 
 	// Clean old requests (older than 60 seconds).
@@ -58,7 +59,7 @@ function get_video_embed(): void {
 
 	// Validate that URL comes from allowed domain (YouTube only).
 	$allowed_domains = array( 'youtube.com', 'youtu.be' );
-	$parsed_url      = \parse_url( $video_url );
+	$parsed_url      = \wp_parse_url( $video_url );
 
 	if ( ! $parsed_url || ! isset( $parsed_url['host'] ) ) {
 		\wp_send_json_error( 'URL vidéo invalide' );
@@ -84,7 +85,7 @@ function get_video_embed(): void {
 		$clean_video_url = \substr( $video_url, 0, \strpos( $video_url, '?' ) );
 	} elseif ( \strpos( $video_url, 'youtube.com/watch' ) !== false && \strpos( $video_url, '&' ) !== false ) {
 		// For youtube.com/watch?v=ID&si=xxx URLs, keep only youtube.com/watch?v=ID.
-		$parts = \parse_url( $video_url );
+		$parts = \wp_parse_url( $video_url );
 		\parse_str( $parts['query'], $query );
 		if ( isset( $query['v'] ) ) {
 			$clean_video_url = 'https://www.youtube.com/watch?v=' . $query['v'];
@@ -115,7 +116,7 @@ function get_video_embed(): void {
 		if ( \strpos( $clean_video_url, 'youtu.be/' ) !== false ) {
 			$youtube_id = \substr( $clean_video_url, \strpos( $clean_video_url, 'youtu.be/' ) + 9 );
 		} elseif ( \strpos( $clean_video_url, 'youtube.com/watch?v=' ) !== false ) {
-			$parts = \parse_url( $clean_video_url );
+			$parts = \wp_parse_url( $clean_video_url );
 			\parse_str( $parts['query'], $query );
 			$youtube_id = $query['v'] ?? '';
 		}

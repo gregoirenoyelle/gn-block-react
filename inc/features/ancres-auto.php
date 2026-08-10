@@ -43,7 +43,7 @@ function h2_ids_to_content( ?string $content ): string {
 	$xpath    = new \DOMXPath( $dom );
 	$headings = $xpath->query( '//h2' );
 
-	if ( ! $headings || $headings->length === 0 ) {
+	if ( ! $headings || 0 === $headings->length ) {
 		return $content;
 	}
 
@@ -59,7 +59,8 @@ function h2_ids_to_content( ?string $content ): string {
 	}
 
 	$modified = $dom->saveHTML( $dom->getElementsByTagName( 'body' )->item( 0 ) );
-	return \preg_replace( '/^<body>|<\/body>$/', '', $modified ) ?: $content;
+	$result   = \preg_replace( '/^<body>|<\/body>$/', '', $modified );
+	return $result ? $result : $content;
 }
 
 // Hooks
