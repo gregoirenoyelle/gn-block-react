@@ -255,5 +255,5 @@ Update Swiper: `npm run update-swiper` (local development only — installs late
 ## Support
 
 - **Developer**: Grégoire Noyelle
-- **Website**: https://www.gregoire-noyelle.com
+- **Website**: https://www.gregoirenoyelle.com
 - **License**: GPL-2.0-or-later
