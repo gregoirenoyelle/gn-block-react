@@ -3,8 +3,8 @@
 Contributors: Grégoire Noyelle
 Requires at least: 6.7
 Tested up to: 6.8
-Requires PHP: 7.4
-Stable tag: 2.3.1
+Requires PHP: 8.0
+Stable tag: 2.4.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: gutenberg, blocks, custom-blocks, react, fse, block-editor, social-sharing, table-of-contents
@@ -98,15 +98,14 @@ Yes, each block has its own settings panel in the Block Editor with various cust
 **Server Requirements:**
 
 * WordPress 6.7 or higher
-* PHP 7.4 or higher
-* Recommended: PHP 8.0+ for optimal performance
+* PHP 8.0 or higher
 
 
 == Credits ==
 
 **Swiper**
 * License: MIT
-* Version: 11.1.15
+* Version: 14.6.0
 * Source: https://swiperjs.com/
 
 **SwiffySlider**

@@ -7,8 +7,7 @@ Custom WordPress Gutenberg blocks plugin developed with React and modern WordPre
 ### Server Requirements
 
 - **WordPress**: 6.7 or higher
-- **PHP**: 7.4 or higher
-- **Recommended**: PHP 8.0+ for optimal performance
+- **PHP**: 8.0 or higher
 
 ## General Information
 
@@ -110,7 +109,7 @@ Advanced image slider using Swiper library.
 - **Category**: Content
 - **Type**: Static (view.js)
 - **Features**: Multiple slides, navigation, pagination, autoplay
-- **Library**: Swiper 12.1.3
+- **Library**: Swiper 14.6.0
 
 ### 10. Image Slider (slider-image)
 
@@ -247,7 +246,7 @@ Custom icon font "Icones Font" uses hexadecimal codes (e.g., `ea0b` for play ico
 
 ### External Libraries
 
-- **Swiper**: v12.1.3 (npm installed, copied to assets)
+- **Swiper**: v14.6.0 (npm installed, copied to assets) — requires Chrome/Edge 110+, Safari/iOS 16.4+, Firefox 110+
 - **SwiffySlider**: Latest version
 
 Update Swiper: `npm run update-swiper` (local development only — installs latest via npm and copies to assets).
